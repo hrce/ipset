@@ -1,0 +1,54 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Go vendor directory
+vendor/
+
+# Go workspace file
+go.work
+
+# Build output
+ipset
+ipset-admin
+*.out
+
+# Runtime data / secrets
+data/config.json
+data/ip_store.json
+data/backups/
+
+# Logs
+*.log
+logs/
+
+# Local env / editor
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.iml
+
+# Snow AI local directory
+.snow/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup

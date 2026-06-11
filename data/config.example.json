@@ -1,0 +1,9 @@
+{
+  "listenAddr": ":8080",
+  "username": "admin",
+  "password": "admin123",
+  "protectedPortRules": [
+    "8080",
+    "9000-9010"
+  ]
+}
